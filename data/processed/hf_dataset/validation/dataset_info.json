@@ -1,0 +1,44 @@
+{
+  "citation": "",
+  "description": "",
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "slang": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "baku": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "kategori": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "asal": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "grup": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "makna": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "status_tinjauan": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": ""
+}

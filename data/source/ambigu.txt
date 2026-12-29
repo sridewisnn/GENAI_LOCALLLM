@@ -1,0 +1,102 @@
+# Slang ambigu: kata yang sama, makna berbeda tergantung konteks. Format: slang => baku | kata=makna
+Gas, kita berangkat sekarang! => Ayo, kita berangkat sekarang! | gas=ayo
+Gas di dapur abis, tolong beliin ya. => Gas di dapur habis, tolong belikan. | gas=bahan bakar
+Injek gasnya pelan-pelan, jalannya licin. => Injak pedal gasnya pelan-pelan, jalannya licin. | gas=pedal
+Kalo ada lowongan mah gas aja daftar. => Jika ada lowongan, langsung saja mendaftar. | gas=langsung lakukan
+Jokes lo receh banget tapi gue ketawa. => Leluconmu sangat sederhana, tetapi saya tertawa. | receh=lelucon sederhana
+Ada duit receh gak buat parkir? => Apakah ada uang receh untuk parkir? | receh=uang pecahan kecil
+Dompet gue isinya receh semua. => Dompet saya hanya berisi uang receh. | receh=uang pecahan kecil
+Dia dikacangin sama temen-temennya. => Dia diabaikan oleh teman-temannya. | kacang=diabaikan
+Gue beli kacang rebus buat nonton bola. => Saya membeli kacang rebus untuk menemani menonton sepak bola. | kacang=makanan
+Chat gue cuma dikacangin doang. => Pesan saya hanya diabaikan. | kacang=diabaikan
+Akhirnya dia nembak gue semalem di taman. => Akhirnya dia menyatakan cinta kepada saya semalam di taman. | nembak=menyatakan cinta
+Polisi nembak ban mobil pelakunya. => Polisi menembak ban mobil pelakunya. | nembak=menembak senjata
+Gue ditembak pas acara perpisahan sekolah, kaget banget ditanya mau jadi pacarnya. => Seseorang menyatakan cinta kepada saya pada acara perpisahan sekolah, saya sangat terkejut ketika ditanya apakah mau menjadi pacarnya. | nembak=menyatakan cinta
+Bikin SIM jangan nembak, ikutin tesnya. => Jangan membuat SIM lewat jalan pintas tidak resmi, ikutilah tesnya. | nembak=lewat jalur tidak resmi
+Hubungan gue digantung tanpa kepastian. => Hubungan saya dibiarkan tanpa kepastian. | gantung=tanpa kepastian
+Bajunya digantung di belakang pintu. => Bajunya digantung di belakang pintu. | gantung=digantungkan
+Ending filmnya gantung, bikin penasaran. => Akhir filmnya tidak tuntas sehingga membuat penasaran. | gantung=tidak tuntas
+Gue baru putus sama cowok gue minggu lalu. => Saya baru mengakhiri hubungan dengan pacar saya minggu lalu. | putus=mengakhiri hubungan
+Tali sepatu gue putus pas lagi lari. => Tali sepatu saya putus ketika sedang berlari. | putus=terpotong
+Teleponnya putus-putus, sinyalnya jelek. => Teleponnya terputus-putus karena sinyalnya buruk. | putus=terputus
+Garing banget lawakannya, gak ada yang ketawa. => Lawakannya sama sekali tidak lucu, tidak ada yang tertawa. | garing=tidak lucu
+Gorengannya masih garing, enak buat dicemil. => Gorengannya masih renyah, enak untuk camilan. | garing=renyah
+Lo garing ah, cari bahan lain dong. => Leluconmu tidak lucu, carilah bahan lain. | garing=tidak lucu
+Rahasianya bocor ke satu kelas. => Rahasianya tersebar ke seluruh kelas. | bocor=tersebar
+Atap kosan gue bocor pas ujan deres. => Atap rumah indekos saya bocor ketika hujan deras. | bocor=berlubang
+Dia tuh mulutnya bocor, jangan cerita apa-apa. => Dia tidak bisa menjaga rahasia, jangan menceritakan apa pun kepadanya. | bocor=tidak bisa menjaga rahasia
+Ban motor gue bocor lagi, sial. => Ban sepeda motor saya bocor lagi, sial. | bocor=berlubang
+Dana beasiswanya udah cair pagi ini. => Dana beasiswanya sudah dicairkan pagi ini. | cair=dana diterima
+Es krimnya cair duluan sebelom dimakan. => Es krimnya mencair sebelum dimakan. | cair=meleleh
+Suasananya langsung cair begitu dia ngelawak. => Suasana langsung menjadi akrab begitu dia melawak. | cair=menjadi akrab
+Gue cabut duluan ya, udah dijemput. => Saya pergi lebih dahulu karena sudah dijemput. | cabut=pergi
+Kemaren gue cabut gigi, sakitnya bukan main. => Kemarin saya mencabut gigi, sakitnya luar biasa. | cabut=mencabut
+Dia ketauan cabut dari kelas matematika. => Dia ketahuan membolos dari kelas matematika. | cabut=membolos
+Laporannya dicabut sama korban. => Laporannya dicabut oleh korban. | cabut=membatalkan
+Konsernya pecah banget semalem! => Konsernya sangat meriah semalam! | pecah=sangat meriah
+Piringnya pecah kesenggol kucing. => Piringnya pecah karena tersenggol kucing. | pecah=hancur
+Tangisnya pecah pas denger kabar itu. => Tangisnya pecah ketika mendengar kabar itu. | pecah=tangis tidak tertahan
+Gue jatuh hati sama kota ini. => Saya jatuh hati kepada kota ini. | jatuh=menyukai
+Dia jatuh dari motor, lututnya lecet. => Dia jatuh dari sepeda motor, lututnya lecet. | jatuh=terjatuh
+Ulang taun gue jatuh di hari Senin. => Hari ulang tahun saya jatuh pada hari Senin. | jatuh=bertepatan
+Sikat aja mumpung gratis! => Ambil saja selagi gratis! | sikat=ambil
+Sikat gigi dulu sebelom tidur. => Sikatlah gigi dahulu sebelum tidur. | sikat=menggosok
+Sandal gue disikat orang di masjid. => Sandal saya dicuri orang di masjid. | sikat=mencuri
+Info basi itu mah, semua orang udah tau. => Itu informasi usang, semua orang sudah mengetahuinya. | basi=usang
+Sayurnya basi, jangan dimakan. => Sayurnya basi, jangan dimakan. | basi=busuk
+Alesan lo basi, ganti yang lain kek. => Alasanmu sudah usang, gantilah dengan yang lain. | basi=usang
+Harga sahamnya digoreng sama bandar. => Harga sahamnya dimanipulasi oleh bandar. | goreng=dimanipulasi
+Isu itu sengaja digoreng biar rame. => Isu itu sengaja dibesar-besarkan agar ramai. | goreng=dibesar-besarkan
+Tempenya digoreng jangan terlalu kering. => Tempenya jangan digoreng terlalu kering. | goreng=memasak
+Dia modusin adek kelas mulu. => Dia selalu mendekati adik kelas dengan maksud terselubung. | modus=mendekati dengan maksud terselubung
+Modus penipuannya lewat telepon. => Modus penipuannya melalui telepon. | modus=cara kejahatan
+Hitung mean, median, sama modusnya. => Hitunglah rata-rata, median, dan modusnya. | modus=istilah statistik
+Muka lo kusut amat, kurang tidur ya? => Wajahmu tampak sangat lesu, apakah kamu kurang tidur? | kusut=lesu
+Kabel earphone gue kusut lagi. => Kabel penyuara telinga saya kusut lagi. | kusut=terbelit
+Gue lagi panas sama dia, jangan disebut dulu namanya. => Saya sedang kesal kepadanya, jangan menyebut namanya dahulu. | panas=kesal
+Badan gue panas dari semalem. => Badan saya demam sejak semalam. | panas=demam
+Jangan dipanas-panasin, ntar mereka berantem. => Jangan diprovokasi, nanti mereka bertengkar. | panas=diprovokasi
+Gue keselek pas dia bilang mau nikah. => Saya tersedak ketika dia berkata akan menikah. | keselek=tersedak
+Otak gue udah panas ngerjain soal ini. => Pikiran saya sudah lelah mengerjakan soal ini. | panas=lelah berpikir
+Dia lagi naik daun gara-gara film itu. => Dia sedang populer karena film itu. | naik daun=populer
+Ulatnya naik daun terus dimakanin semua. => Ulatnya naik ke daun, lalu memakan semuanya. | naik daun=memanjat daun
+Timnya kena mental abis kebobolan tiga gol. => Mental tim itu jatuh setelah kebobolan tiga gol. | kena=terpengaruh
+Bola gue kena kaca tetangga. => Bola saya mengenai kaca tetangga. | kena=mengenai
+Lo kena tipu, itu barang palsu. => Kamu tertipu, itu barang palsu. | kena=menjadi korban
+Gue mental dari sofa pas dia duduk. => Saya terpental dari sofa ketika dia duduk. | mental=terpental
+Kerja sampingan gue jualan kue, lumayan buat jajan. => Pekerjaan sampingan saya berjualan kue, cukup untuk uang jajan. | jajan=uang saku
+Bapaknya orang gede di kementerian. => Ayahnya seorang pejabat tinggi di kementerian. | gede=berkedudukan tinggi
+Bajunya kurang gede, ada ukuran lain? => Bajunya kurang besar, apakah ada ukuran lain? | gede=besar
+Dia main belakang sama rekan bisnisnya. => Dia berbuat curang secara diam-diam terhadap rekan bisnisnya. | main belakang=curang
+Anak-anak lagi main di belakang rumah. => Anak-anak sedang bermain di belakang rumah. | main belakang=bermain
+Lo makan teman ya, tega banget. => Kamu mengkhianati teman, tega sekali. | makan teman=berkhianat
+Gue makan bareng temen di kantin. => Saya makan bersama teman di kantin. | makan teman=makan bersama
+Kejadian itu makan korban dua orang. => Kejadian itu menelan dua korban. | makan=menelan korban
+Ini aplikasinya makan memori banget. => Aplikasi ini memakai sangat banyak memori. | makan=memakai
+Dia angkat kaki dari rumah itu kemaren. => Dia pergi meninggalkan rumah itu kemarin. | angkat kaki=pergi
+Tolong angkat kakinya, mau gue sapu. => Tolong angkat kakinya, saya ingin menyapu. | angkat kaki=mengangkat kaki
+Teleponnya gak diangkat-angkat dari tadi. => Teleponnya tidak dijawab sejak tadi. | angkat=menjawab telepon
+Gue dibanting harga sama saingan sebelah. => Pesaing di sebelah menurunkan harga secara drastis untuk menyaingi saya. | banting=menurunkan harga
+Pintunya dibanting keras banget. => Pintunya dibanting sangat keras. | banting=menutup keras
+Dia banting tulang buat nyekolahin adeknya. => Dia bekerja keras untuk menyekolahkan adiknya. | banting=bekerja keras
+Gue lagi seret banget bulan ini, belom gajian. => Keuangan saya sedang sangat sulit bulan ini, saya belum menerima gaji. | seret=kesulitan uang
+Tenggorokan gue seret, minta minum dong. => Tenggorokan saya kering, tolong beri saya minum. | seret=kering
+Jangan diseret mejanya, ntar lantainya baret. => Jangan menyeret mejanya, nanti lantainya tergores. | seret=menarik
+Dia emang tajir, mobilnya aja tiga. => Dia memang kaya, mobilnya saja tiga. | tajir=kaya
+Kodenya susah ditebak, dia gak peka. => Isyaratnya sulit ditebak, dan dia tidak peka. | kode=isyarat
+Udah gue kasih kode tapi dia gak ngerti juga perasaan gue. => Saya sudah memberinya isyarat, tetapi dia tetap tidak memahami perasaan saya. | kode=isyarat
+Kode OTP-nya jangan dikasih ke siapa-siapa. => Jangan memberikan kode OTP-nya kepada siapa pun. | kode=sandi
+Gue nyangkut di level lima dari kemaren. => Saya tertahan di level lima sejak kemarin. | nyangkut=tertahan
+Layangannya nyangkut di pohon mangga. => Layang-layangnya tersangkut di pohon mangga. | nyangkut=tersangkut
+Dia bawa-bawa nama bokapnya mulu. => Dia selalu menyebut-nyebut nama ayahnya. | bawa=menyebut
+Jangan dibawa ke hati ya omongan gue. => Jangan memasukkan perkataan saya ke dalam hati. | bawa=memasukkan ke hati
+Main lo bersih banget tadi di lapangan. => Permainanmu tadi sangat sportif di lapangan. | bersih=sportif
+Gaji bersih gue empat juta sebulan. => Gaji bersih saya empat juta per bulan. | bersih=setelah potongan
+Kamarnya udah bersih, tinggal dipel. => Kamarnya sudah bersih, tinggal dipel. | bersih=tidak kotor
+Gue cinta mati sama dia. => Saya sangat mencintainya. | mati=sangat
+HP gue mati, lupa dicas. => Ponsel saya mati karena saya lupa mengisi dayanya. | mati=tidak menyala
+Mati gue, tugasnya ketinggalan! => Celaka, tugas saya tertinggal! | mati=celaka
+Dia dapet lampu ijo dari orang tuanya buat kuliah di luar kota. => Dia mendapat izin dari orang tuanya untuk kuliah di luar kota. | lampu hijau=izin
+Jalan aja, lampunya udah ijo. => Jalan saja, lampunya sudah hijau. | lampu hijau=lampu lalu lintas
+Gue lagi jalan sama anak akuntansi, udah dua bulan pacaran. => Saya sedang menjalin hubungan dengan mahasiswa akuntansi, kami sudah dua bulan berpacaran. | jalan=berpacaran
+Gue ke kampus jalan kaki tiap hari. => Saya berjalan kaki ke kampus setiap hari. | jalan=berjalan kaki

@@ -1,0 +1,26 @@
+# Input sudah baku: model harus membiarkannya apa adanya
+Rapat akan dimulai pukul sembilan pagi di ruang utama. => Rapat akan dimulai pukul sembilan pagi di ruang utama.
+Mohon mengisi daftar hadir sebelum memasuki ruangan. => Mohon mengisi daftar hadir sebelum memasuki ruangan.
+Penelitian ini bertujuan menganalisis pola penggunaan bahasa. => Penelitian ini bertujuan menganalisis pola penggunaan bahasa.
+Ibu saya bekerja sebagai guru sekolah dasar. => Ibu saya bekerja sebagai guru sekolah dasar.
+Apakah Anda sudah menerima surat undangannya? => Apakah Anda sudah menerima surat undangannya?
+Kami mengucapkan terima kasih atas bantuan yang diberikan. => Kami mengucapkan terima kasih atas bantuan yang diberikan.
+Harga beras naik sejak awal bulan ini. => Harga beras naik sejak awal bulan ini.
+Kereta tujuan Bandung berangkat dari jalur tiga. => Kereta tujuan Bandung berangkat dari jalur tiga.
+Dia membaca buku di perpustakaan setiap sore. => Dia membaca buku di perpustakaan setiap sore.
+Hasil pemeriksaan akan diumumkan minggu depan. => Hasil pemeriksaan akan diumumkan minggu depan.
+Pemerintah daerah memperbaiki jalan yang rusak. => Pemerintah daerah memperbaiki jalan yang rusak.
+Saya belum menyelesaikan laporan keuangan bulan lalu. => Saya belum menyelesaikan laporan keuangan bulan lalu.
+Bahasa Indonesia adalah bahasa persatuan. => Bahasa Indonesia adalah bahasa persatuan.
+Petani menanam padi pada awal musim hujan. => Petani menanam padi pada awal musim hujan.
+Tolong simpan berkas ini di lemari. => Tolong simpan berkas ini di lemari.
+Kakak saya melanjutkan pendidikan di Semarang. => Kakak saya melanjutkan pendidikan di Semarang.
+Pengumuman kelulusan dapat dilihat melalui situs resmi. => Pengumuman kelulusan dapat dilihat melalui situs resmi.
+Jumlah peserta pelatihan mencapai seratus orang. => Jumlah peserta pelatihan mencapai seratus orang.
+Mereka tidak hadir karena sedang sakit. => Mereka tidak hadir karena sedang sakit.
+Air laut terasa asin karena mengandung garam. => Air laut terasa asin karena mengandung garam.
+Toko itu tutup setiap hari Minggu. => Toko itu tutup setiap hari Minggu.
+Mengapa kamu tidak memberi tahu saya? => Mengapa kamu tidak memberi tahu saya?
+Dosen meminta mahasiswa mengumpulkan tugas tepat waktu. => Dosen meminta mahasiswa mengumpulkan tugas tepat waktu.
+Pasien dianjurkan beristirahat selama tiga hari. => Pasien dianjurkan beristirahat selama tiga hari.
+Kami akan menghubungi Bapak melalui surel. => Kami akan menghubungi Bapak melalui surel.

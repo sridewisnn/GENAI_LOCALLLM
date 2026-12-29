@@ -1,0 +1,115 @@
+id,slang,baku,kategori,asal,grup,makna,split,status_tinjauan
+slg-00025,"Waktu presentasi tadi suara gue sempet gemeteran, tapi lama-lama enakan dan malah keasikan ngomong.","Saat presentasi tadi suara saya sempat gemetar, tetapi lama-kelamaan saya merasa lebih nyaman dan justru terlalu asyik berbicara.",panjang,tulisan,T0426,,test,belum_ditinjau_manusia
+slg-00032,"Sayurnya basi, jangan dimakan.","Sayurnya basi, jangan dimakan.",ambigu,tulisan,T0044,basi=busuk,test,belum_ditinjau_manusia
+slg-00046,Sikat gigi dulu sebelom tidur.,Sikatlah gigi dahulu sebelum tidur.,ambigu,tulisan,T0041,sikat=menggosok,test,belum_ditinjau_manusia
+slg-00062,Gue literally nangis pas nonton ending-nya.,Saya benar-benar menangis ketika menonton bagian akhirnya.,campuran,tulisan,T0128,,test,belum_ditinjau_manusia
+slg-00065,dy blm bls chat gw dr kmrn,Dia belum membalas pesan saya sejak kemarin.,singkatan,tulisan,T0558,,test,belum_ditinjau_manusia
+slg-00073,"Lo mah enak, rumahnya deket.",Kamu beruntung karena rumahmu dekat.,percakapan,tulisan,T0493,,test,belum_ditinjau_manusia
+slg-00082,"Feed IG lo estetik banget, pake filter apa?","Tampilan Instagram-mu sangat indah, kamu memakai filter apa?",medsos,tulisan,T0341,,test,belum_ditinjau_manusia
+slg-00100,"Gue sama dia udah temenan dari SMP, jadi udah hafal banget kelakuannya kalo lagi bete.","Saya dan dia sudah berteman sejak SMP, jadi saya sudah sangat hafal tingkah lakunya ketika sedang kesal.",panjang,tulisan,T0444,,test,belum_ditinjau_manusia
+slg-00107,"Kemaren sempet ada tawaran kerja di luar kota, cuma gue tolak soalnya gak ada yang jagain nyokap di rumah.","Kemarin sempat ada tawaran kerja di luar kota, tetapi saya tolak karena tidak ada yang menjaga ibu di rumah.",panjang,tulisan,T0424,,test,belum_ditinjau_manusia
+slg-00108,Pintunya dibanting keras banget.,Pintunya dibanting sangat keras.,ambigu,tulisan,T0078,banting=menutup keras,test,belum_ditinjau_manusia
+slg-00191,Badan gue panas dari semalem.,Badan saya demam sejak semalam.,ambigu,tulisan,T0055,panas=demam,test,belum_ditinjau_manusia
+slg-00208,"Dia tuh orangnya klepon mode on, ngerti gak?","Dia orangnya ""klepon mode on"", apakah kamu mengerti?",tak_dikenal,tulisan,T0606,,test,belum_ditinjau_manusia
+slg-00210,Gue ke kampus jalan kaki tiap hari.,Saya berjalan kaki ke kampus setiap hari.,ambigu,tulisan,T0100,jalan=berjalan kaki,test,belum_ditinjau_manusia
+slg-00242,Dia ketauan cabut dari kelas matematika.,Dia ketahuan membolos dari kelas matematika.,ambigu,tulisan,T0032,cabut=membolos,test,belum_ditinjau_manusia
+slg-00257,Ntar gue kabarin lagi kalo udah sampe.,Nanti saya beri kabar lagi jika sudah sampai.,percakapan,tulisan,T0456,,test,belum_ditinjau_manusia
+slg-00275,"Gue sih oke-oke aja, terserah kalian.","Saya setuju saja, terserah kalian.",percakapan,tulisan,T0502,,test,belum_ditinjau_manusia
+slg-00294,Please banget jangan cancel last minute.,Saya mohon jangan membatalkan pada saat-saat terakhir.,campuran,tulisan,T0141,,test,belum_ditinjau_manusia
+slg-00325,Kemakan clickbait lagi gue.,Saya terjebak judul umpan klik lagi.,medsos,tulisan,T0355,,test,belum_ditinjau_manusia
+slg-00352,Thread-nya panjang tapi daging semua.,"Utasnya panjang, tetapi semua isinya bermanfaat.",medsos,tulisan,T0361,,test,belum_ditinjau_manusia
+slg-00384,"Temen gue nyebut itu glimbo, gue juga gak ngerti.","Teman saya menyebut itu ""glimbo"", saya juga tidak mengerti.",tak_dikenal,tulisan,T0624,,test,belum_ditinjau_manusia
+slg-00445,Duit gue abis buat bayar kosan.,Uang saya habis untuk membayar rumah indekos.,percakapan,tulisan,T0481,,test,belum_ditinjau_manusia
+slg-00465,"Orang rumah udah pada tidur, jangan berisik.","Orang rumah sudah tidur, jangan berisik.",informal,tulisan,T0243,,test,belum_ditinjau_manusia
+slg-00505,"Sitasi gue berantakan, pake aplikasi apa ya enaknya?","Sitasi saya berantakan, sebaiknya memakai aplikasi apa?",mahasiswa,tulisan,T0317,,test,belum_ditinjau_manusia
+slg-00509,Gue belom siap ketemu calon mertua.,Saya belum siap bertemu calon mertua.,percakapan,tulisan,T0532,,test,belum_ditinjau_manusia
+slg-00521,Bajunya digantung di belakang pintu.,Bajunya digantung di belakang pintu.,ambigu,tulisan,T0015,gantung=digantungkan,test,belum_ditinjau_manusia
+slg-00577,dpt undangan gk? gw blm dpt nih,Apakah kamu mendapat undangan? Saya belum mendapatkannya.,singkatan,tulisan,T0575,,test,belum_ditinjau_manusia
+slg-00579,Gue gak lulus matkul ini gegara lupa ngumpulin UTS.,Saya tidak lulus mata kuliah ini karena lupa mengumpulkan UTS.,mahasiswa,tulisan,T0312,,test,belum_ditinjau_manusia
+slg-00582,"Programnya error mulu, udah gue utak-atik dari pagi.","Programnya selalu mengalami galat, padahal sudah saya perbaiki sejak pagi.",mahasiswa,tulisan,T0322,,test,belum_ditinjau_manusia
+slg-00636,"Pas gue cek lagi ternyata alamatnya salah nomor, pantesan aja paketnya balik terus ke gudang.","Ketika saya periksa lagi, ternyata nomor alamatnya salah, pantas saja paketnya selalu kembali ke gudang.",panjang,tulisan,T0445,,test,belum_ditinjau_manusia
+slg-00648,Which is itu bukan salah gue sebenernya.,Sebenarnya itu bukan kesalahan saya.,campuran,tulisan,T0127,,test,belum_ditinjau_manusia
+slg-00655,Lo harus set boundaries sama temen kayak gitu.,Kamu harus menetapkan batasan dengan teman seperti itu.,campuran,tulisan,T0162,,test,belum_ditinjau_manusia
+slg-00665,"sy tggu smp jam 3, klo gk dtg sy tinggal","Saya tunggu sampai pukul 3, jika tidak datang akan saya tinggalkan.",singkatan,tulisan,T0564,,test,belum_ditinjau_manusia
+slg-00671,FYP gue isinya kucing semua.,Laman rekomendasi saya berisi video kucing semua.,medsos,tulisan,T0358,,test,belum_ditinjau_manusia
+slg-00694,Kita brainstorming dulu sebelum mulai coding.,Kita bertukar pikiran dahulu sebelum mulai menulis kode.,campuran,tulisan,T0154,,test,belum_ditinjau_manusia
+slg-00705,Gue nge-tweet malah diserang fans-nya.,"Saya menulis cuitan, tetapi justru diserang oleh penggemarnya.",medsos,tulisan,T0352,,test,belum_ditinjau_manusia
+slg-00732,"Gue baru sadar dompet gue ilang pas mau bayar parkir, akhirnya balik lagi ke warung makan tadi dan untungnya disimpenin sama yang jual.","Saya baru menyadari dompet saya hilang ketika akan membayar parkir, akhirnya saya kembali ke warung makan tadi dan untungnya dompet itu disimpankan oleh penjualnya.",panjang,tulisan,T0407,,test,belum_ditinjau_manusia
+slg-00733,"Kerjaannya udah beres semua, tinggal pulang.","Pekerjaannya sudah selesai semua, tinggal pulang.",informal,tulisan,T0222,,test,belum_ditinjau_manusia
+slg-00747,Nggak apple to apple lah kalo dibandingin sama itu.,Tidak setara jika dibandingkan dengan itu.,campuran,tulisan,T0190,,test,belum_ditinjau_manusia
+slg-00766,"gws ya, smg cpt smbuh",Semoga lekas sembuh.,singkatan,tulisan,T0549,,test,belum_ditinjau_manusia
+slg-00769,Auto checkout kalo lagi diskon gede.,Saya langsung membeli jika sedang ada diskon besar.,medsos,tulisan,T0365,,test,belum_ditinjau_manusia
+slg-00774,"Lo kena tipu, itu barang palsu.","Kamu tertipu, itu barang palsu.",ambigu,tulisan,T0063,kena=menjadi korban,test,belum_ditinjau_manusia
+slg-00790,"Yuk cabut, udah malem nih.","Mari kita pergi, hari sudah malam.",percakapan,tulisan,T0455,,test,belum_ditinjau_manusia
+slg-00804,Dari dulu gue nggak suka pedes.,Sejak dahulu saya tidak suka makanan pedas.,percakapan,tulisan,T0509,,test,belum_ditinjau_manusia
+slg-00806,Dia modusin adek kelas mulu.,Dia selalu mendekati adik kelas dengan maksud terselubung.,ambigu,tulisan,T0049,modus=mendekati dengan maksud terselubung,test,belum_ditinjau_manusia
+slg-00830,Netijen maha benar dengan segala komennya.,Warganet selalu merasa paling benar dengan segala komentarnya.,medsos,tulisan,T0377,,test,belum_ditinjau_manusia
+slg-00888,File-nya udah gue share di drive ya.,Berkasnya sudah saya bagikan di Drive.,campuran,tulisan,T0139,,test,belum_ditinjau_manusia
+slg-00924,"Dosen gue baik, sering ngasih nilai tambahan.","Dosen saya baik, beliau sering memberikan nilai tambahan.",mahasiswa,tulisan,T0292,,test,belum_ditinjau_manusia
+slg-00940,"Komentarnya di-pin sama kreatornya, seneng banget!","Komentar saya disematkan oleh kreatornya, saya sangat senang!",medsos,tulisan,T0395,,test,belum_ditinjau_manusia
+slg-00948,Saya kerja di sini udah mau sepuluh taun.,Saya sudah hampir sepuluh tahun bekerja di sini.,informal,tulisan,T0245,,test,belum_ditinjau_manusia
+slg-00984,Lo kalo jalan liat-liat dong!,"Jika berjalan, perhatikan sekelilingmu!",percakapan,tulisan,T0511,,test,belum_ditinjau_manusia
+slg-01003,"Jamnya mati, kayaknya batrenya abis.","Jamnya mati, sepertinya baterainya habis.",informal,tulisan,T0230,,test,belum_ditinjau_manusia
+slg-01025,"Sebelom lo beli HP itu, coba bandingin dulu spek sama harganya di beberapa toko biar gak nyesel.","Sebelum kamu membeli ponsel itu, coba bandingkan dahulu spesifikasi dan harganya di beberapa toko agar tidak menyesal.",panjang,tulisan,T0411,,test,belum_ditinjau_manusia
+slg-01026,"Doi udah punya pacar, jangan ngarep lagi deh.","Dia sudah mempunyai pacar, jangan berharap lagi.",percakapan,tulisan,T0451,,test,belum_ditinjau_manusia
+slg-01034,Wifi kantor lagi ngadat dari pagi.,Wi-Fi kantor sedang bermasalah sejak pagi.,informal,tulisan,T0200,,test,belum_ditinjau_manusia
+slg-01047,Gue lagi zorbi banget hari ini.,"Saya sedang sangat ""zorbi"" hari ini.",tak_dikenal,tulisan,T0605,,test,belum_ditinjau_manusia
+slg-01051,"Sidang gue diundur minggu depan, deg-degan banget.","Sidang saya diundur ke minggu depan, saya sangat gugup.",mahasiswa,tulisan,T0275,,test,belum_ditinjau_manusia
+slg-01073,omg gk nyangka bs mng,"Astaga, saya tidak menyangka bisa menang.",singkatan,tulisan,T0587,,test,belum_ditinjau_manusia
+slg-01081,Tesis abang gue tebelnya kayak bantal.,Tesis kakak laki-laki saya setebal bantal.,mahasiswa,tulisan,T0313,,test,belum_ditinjau_manusia
+slg-01092,Petani menanam padi pada awal musim hujan.,Petani menanam padi pada awal musim hujan.,baku,tulisan,T0114,,test,belum_ditinjau_manusia
+slg-01098,"Lo boleh gak setuju sama gue, tapi gak usah pake nada tinggi dong, kita kan bisa ngobrol baik-baik.","Kamu boleh tidak setuju dengan saya, tetapi tidak perlu memakai nada tinggi, kita bisa berbicara baik-baik.",panjang,tulisan,T0415,,test,belum_ditinjau_manusia
+slg-01106,Dompet gue ketinggalan di rumah temen.,Dompet saya tertinggal di rumah teman.,percakapan,tulisan,T0507,,test,belum_ditinjau_manusia
+slg-01138,"Lo tuh kebanyakan mikir, jalanin aja dulu.","Kamu terlalu banyak berpikir, jalani saja dahulu.",percakapan,tulisan,T0519,,test,belum_ditinjau_manusia
+slg-01162,Ini aplikasinya makan memori banget.,Aplikasi ini memakai sangat banyak memori.,ambigu,tulisan,T0073,makan=memakai,test,belum_ditinjau_manusia
+slg-01187,"asap bgt nih, ditunggu bos",Ini harus sesegera mungkin karena sudah ditunggu atasan.,singkatan,tulisan,T0603,,test,belum_ditinjau_manusia
+slg-01193,Spill dong beli bajunya di mana.,Tolong beri tahu di mana kamu membeli bajunya.,medsos,tulisan,T0332,,test,belum_ditinjau_manusia
+slg-01198,Paketnya nyasar ke tetangga sebelah.,Paketnya salah kirim ke tetangga sebelah.,informal,tulisan,T0196,,test,belum_ditinjau_manusia
+slg-01202,"org nya baik kok, cm agk pendiem","Orangnya baik, hanya agak pendiam.",singkatan,tulisan,T0565,,test,belum_ditinjau_manusia
+slg-01251,Jujur gue lagi burnout parah.,Sejujurnya saya sedang sangat kelelahan secara mental.,campuran,tulisan,T0138,,test,belum_ditinjau_manusia
+slg-01288,Followers gue naik seribu dalam seminggu.,Pengikut saya bertambah seribu dalam seminggu.,medsos,tulisan,T0343,,test,belum_ditinjau_manusia
+slg-01295,Tag gue kalo udah di-upload ya.,Tandai saya jika sudah diunggah.,medsos,tulisan,T0381,,test,belum_ditinjau_manusia
+slg-01314,Mbahnya masih kuat jalan kaki ke sawah tiap hari.,Kakeknya masih kuat berjalan kaki ke sawah setiap hari.,informal,tulisan,T0238,,test,belum_ditinjau_manusia
+slg-01327,"HP gue mati, lupa dicas.",Ponsel saya mati karena saya lupa mengisi dayanya.,ambigu,tulisan,T0095,mati=tidak menyala,test,belum_ditinjau_manusia
+slg-01340,Kelar UAS kita healing ke pantai yuk.,"Setelah UAS selesai, mari kita berlibur ke pantai untuk menenangkan diri.",mahasiswa,tulisan,T0306,,test,belum_ditinjau_manusia
+slg-01351,"hrs dtg ya, jgn smp gk","Harus datang, jangan sampai tidak.",singkatan,tulisan,T0585,,test,belum_ditinjau_manusia
+slg-01375,Sandal gue disikat orang di masjid.,Sandal saya dicuri orang di masjid.,ambigu,tulisan,T0042,sikat=mencuri,test,belum_ditinjau_manusia
+slg-01415,"Gue wisuda bulan depan, dateng ya kalian!","Saya diwisuda bulan depan, kalian harus datang!",mahasiswa,tulisan,T0300,,test,belum_ditinjau_manusia
+slg-01433,Gue gak suka orang yang suka ngeplintir-vonga.,"Saya tidak suka orang yang suka ""ngeplintir-vonga"".",tak_dikenal,tulisan,T0614,,test,belum_ditinjau_manusia
+slg-01464,"Nyokap lagi masak rendang, lo mampir aja.","Ibu sedang memasak rendang, kamu singgah saja.",percakapan,tulisan,T0472,,test,belum_ditinjau_manusia
+slg-01506,Kodingan gue jalan tapi gue gak tau kenapa.,"Kode program saya berjalan, tetapi saya tidak tahu sebabnya.",mahasiswa,tulisan,T0323,,test,belum_ditinjau_manusia
+slg-01514,Anak kosan mah tanggal tua makannya mi instan terus.,"Pada akhir bulan, penghuni rumah indekos selalu makan mi instan.",mahasiswa,tulisan,T0276,,test,belum_ditinjau_manusia
+slg-01517,"Gas di dapur abis, tolong beliin ya.","Gas di dapur habis, tolong belikan.",ambigu,tulisan,T0001,gas=bahan bakar,test,belum_ditinjau_manusia
+slg-01535,Hasil pemeriksaan akan diumumkan minggu depan.,Hasil pemeriksaan akan diumumkan minggu depan.,baku,tulisan,T0110,,test,belum_ditinjau_manusia
+slg-01540,"maap ye, smlm gw ktiduran","Maaf, semalam saya tertidur.",singkatan,tulisan,T0604,,test,belum_ditinjau_manusia
+slg-01554,"Airnya mati lagi, untung udah nampung semalem.","Air tidak mengalir lagi, untung semalam sudah menampung.",informal,tulisan,T0208,,test,belum_ditinjau_manusia
+slg-01574,"Gue suka kerja di sini karena orangnya baik-baik, cuma ya gajinya segitu-gitu aja dari dulu.","Saya suka bekerja di sini karena orang-orangnya baik, hanya saja gajinya sejak dahulu tidak banyak berubah.",panjang,tulisan,T0421,,test,belum_ditinjau_manusia
+slg-01618,Dia banting tulang buat nyekolahin adeknya.,Dia bekerja keras untuk menyekolahkan adiknya.,ambigu,tulisan,T0079,banting=bekerja keras,test,belum_ditinjau_manusia
+slg-01650,Udah bikin outline tapi mentok di latar belakang.,"Saya sudah membuat kerangka, tetapi buntu pada bagian latar belakang.",mahasiswa,tulisan,T0314,,test,belum_ditinjau_manusia
+slg-01672,"Kemarin gue interview pake bahasa Inggris, nervous abis.","Kemarin saya diwawancarai dalam bahasa Inggris, saya sangat gugup.",campuran,tulisan,T0180,,test,belum_ditinjau_manusia
+slg-01697,ktny hrg bensin mau naik lg,Katanya harga bensin akan naik lagi.,singkatan,tulisan,T0600,,test,belum_ditinjau_manusia
+slg-01712,Chat gue cuma dikacangin doang.,Pesan saya hanya diabaikan.,ambigu,tulisan,T0009,kacang=diabaikan,test,belum_ditinjau_manusia
+slg-01723,"Dia ngajak gue bisnis bareng, tapi pas ditanya modalnya berapa malah muter-muter, jadi gue agak curiga.","Dia mengajak saya berbisnis bersama, tetapi ketika ditanya berapa modalnya justru berbelit-belit sehingga saya agak curiga.",panjang,tulisan,T0408,,test,belum_ditinjau_manusia
+slg-01762,Bisa minta feedback-nya gak soal desain ini?,Bolehkah saya meminta masukan mengenai desain ini?,campuran,tulisan,T0134,,test,belum_ditinjau_manusia
+slg-01788,Akhirnya dia nembak gue semalem di taman.,Akhirnya dia menyatakan cinta kepada saya semalam di taman.,ambigu,tulisan,T0010,nembak=menyatakan cinta,test,belum_ditinjau_manusia
+slg-01807,Kereta tujuan Bandung berangkat dari jalur tiga.,Kereta tujuan Bandung berangkat dari jalur tiga.,baku,tulisan,T0108,,test,belum_ditinjau_manusia
+slg-01816,Rapat akan dimulai pukul sembilan pagi di ruang utama.,Rapat akan dimulai pukul sembilan pagi di ruang utama.,baku,tulisan,T0101,,test,belum_ditinjau_manusia
+slg-01828,Kuliah online bikin gue gampang ngantuk.,Kuliah daring membuat saya mudah mengantuk.,mahasiswa,tulisan,T0289,,test,belum_ditinjau_manusia
+slg-01868,Plot twist-nya bikin gue melongo.,Kejutan alur ceritanya membuat saya tercengang.,medsos,tulisan,T0362,,test,belum_ditinjau_manusia
+slg-01878,Seminar proposal gue lancar jaya!,Seminar proposal saya berjalan sangat lancar!,mahasiswa,tulisan,T0296,,test,belum_ditinjau_manusia
+slg-01885,Anak saya demamnya naik turun dari kemaren.,Demam anak saya naik turun sejak kemarin.,informal,tulisan,T0197,,test,belum_ditinjau_manusia
+slg-01898,utk sementara tmpt nya dtutup dlu,Untuk sementara tempatnya ditutup dahulu.,singkatan,tulisan,T0595,,test,belum_ditinjau_manusia
+slg-01902,"Kopernya kelebihan dua kilo, harus bayar lagi.","Kopernya kelebihan dua kilogram, harus membayar lagi.",informal,tulisan,T0241,,test,belum_ditinjau_manusia
+slg-01960,Dia lagi struggle banget sama skripsinya.,Dia sedang sangat kesulitan mengerjakan skripsinya.,campuran,tulisan,T0148,,test,belum_ditinjau_manusia
+slg-01969,"Suaranya kecil banget, gak kedengeran dari sini.","Suaranya sangat pelan, tidak terdengar dari sini.",informal,tulisan,T0242,,test,belum_ditinjau_manusia
+slg-01995,"no hp gw gnti, save ya","Nomor ponsel saya berganti, tolong simpan.",singkatan,tulisan,T0602,,test,belum_ditinjau_manusia
+slg-02005,"Gue cabut duluan ya, udah dijemput.",Saya pergi lebih dahulu karena sudah dijemput.,ambigu,tulisan,T0030,cabut=pergi,test,belum_ditinjau_manusia
+slg-02027,Temen gue yang itu orangnya asik banget.,Teman saya yang itu sangat menyenangkan.,percakapan,tulisan,T0460,,test,belum_ditinjau_manusia
+slg-02050,"Gue lagi low budget, masak sendiri aja.","Anggaran saya sedang terbatas, jadi saya memasak sendiri saja.",campuran,tulisan,T0188,,test,belum_ditinjau_manusia
+slg-02098,Kok lo tega banget ninggalin gue sendirian?,Mengapa kamu begitu tega meninggalkan saya sendirian?,percakapan,tulisan,T0469,,test,belum_ditinjau_manusia
+slg-02103,Lo udah kelar skripsi belom?,Apakah kamu sudah menyelesaikan skripsi?,mahasiswa,tulisan,T0258,,test,belum_ditinjau_manusia
+slg-02104,Bapaknya orang gede di kementerian.,Ayahnya seorang pejabat tinggi di kementerian.,ambigu,tulisan,T0066,gede=berkedudukan tinggi,test,belum_ditinjau_manusia
+slg-02110,Gue udah bilangin berkali-kali tapi dia tetep ngeyel.,"Saya sudah menasihatinya berkali-kali, tetapi dia tetap membantah.",percakapan,tulisan,T0479,,test,belum_ditinjau_manusia
+slg-02112,Gue males debat sama orang yang keras kepala.,Saya enggan berdebat dengan orang yang keras kepala.,percakapan,tulisan,T0496,,test,belum_ditinjau_manusia
+slg-02116,"Barangnya kosong, paling minggu depan baru ada.","Barangnya habis, mungkin baru tersedia minggu depan.",informal,tulisan,T0202,,test,belum_ditinjau_manusia
+slg-02125,"Kemaren gue ketemu mantan di mall, canggung abis.","Kemarin saya bertemu mantan pacar di pusat perbelanjaan, suasananya sangat canggung.",percakapan,tulisan,T0461,,test,belum_ditinjau_manusia

@@ -1,0 +1,41 @@
+{
+  "total": 2148,
+  "split": {
+    "train": 1973,
+    "validation": 61,
+    "test": 114
+  },
+  "asal": {
+    "kerangka": 1243,
+    "tulisan": 630,
+    "variasi": 275
+  },
+  "kategori": {
+    "singkatan": 160,
+    "mahasiswa": 316,
+    "informal": 353,
+    "percakapan": 516,
+    "medsos": 239,
+    "campuran": 267,
+    "panjang": 85,
+    "ambigu": 150,
+    "tak_dikenal": 37,
+    "baku": 25
+  },
+  "target_unik": 1873,
+  "kategori_test": {
+    "panjang": 9,
+    "ambigu": 18,
+    "campuran": 12,
+    "singkatan": 12,
+    "percakapan": 17,
+    "medsos": 12,
+    "tak_dikenal": 4,
+    "informal": 12,
+    "mahasiswa": 14,
+    "baku": 4
+  },
+  "log": {},
+  "seed": 42,
+  "ambang_kemiripan": 0.6
+}

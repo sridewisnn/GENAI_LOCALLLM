@@ -1,0 +1,143 @@
+{
+ "jumlah": 114,
+ "meta": {
+  "uji_asap": false,
+  "waktu": "2026-12-29T05:45:12.885040+00:00",
+  "backend": "transformers",
+  "jumlah": 114,
+  "detik": {
+   "base": 27.8,
+   "ft": 24.6
+  },
+  "model": {
+   "base": "Qwen/Qwen2.5-1.5B-Instruct",
+   "ft": "outputs/slangify-lora/adapter"
+  },
+  "inferensi": {
+   "max_new_tokens": 160,
+   "temperature": 0.0,
+   "top_k": 1,
+   "top_p": 1.0,
+   "repetition_penalty": 1.0,
+   "seed": 42
+  },
+  "prompt_sistem": "Kamu adalah penerjemah bahasa gaul Indonesia ke Bahasa Indonesia baku. Tulis ulang kalimat pengguna menjadi kalimat baku yang maknanya sama. Jangan menambah atau menghilangkan informasi. Jika ada kata yang artinya tidak kamu ketahui, pertahankan kata itu dalam tanda kutip dan jangan mengarang artinya. Jawab hanya dengan kalimat hasil terjemahan.",
+  "sha256_test": "5719b21faf0403df2f1c29d64236c479a53bad569b6e4d67923b75ec11b2cdb0"
+ },
+ "korpus": {
+  "salin": {
+   "bleu": 16.412003435678276,
+   "chrf": 41.18642535393581,
+   "rougeL": 34.44382321906595,
+   "semantik": 70.57384870815696
+  },
+  "base": {
+   "bleu": 24.61149220217651,
+   "chrf": 49.40924591180859,
+   "rougeL": 49.981957087134056,
+   "semantik": 78.86297049229606
+  },
+  "ft": {
+   "bleu": 34.991972800277566,
+   "chrf": 59.72817796342312,
+   "rougeL": 60.42099998969129,
+   "semantik": 81.59409379749967
+  }
+ },
+ "kategori": {
+  "ambigu": {
+   "jumlah": 18,
+   "salin": 50.92396452912188,
+   "base": 47.41373978340672,
+   "ft": 65.67381319557377
+  },
+  "baku": {
+   "jumlah": 4,
+   "salin": 100.0,
+   "base": 78.16290899850338,
+   "ft": 96.9643807565219
+  },
+  "campuran": {
+   "jumlah": 12,
+   "salin": 27.934195339834584,
+   "base": 40.5570081181516,
+   "ft": 48.205365322279356
+  },
+  "informal": {
+   "jumlah": 12,
+   "salin": 56.08350908422727,
+   "base": 59.906986936142545,
+   "ft": 63.26780099347795
+  },
+  "mahasiswa": {
+   "jumlah": 14,
+   "salin": 36.172408517744906,
+   "base": 50.12616633577688,
+   "ft": 59.541589297324876
+  },
+  "medsos": {
+   "jumlah": 12,
+   "salin": 29.875720004304117,
+   "base": 36.312280908799984,
+   "ft": 42.805024116903446
+  },
+  "panjang": {
+   "jumlah": 9,
+   "salin": 45.193895225938654,
+   "base": 53.88877188172199,
+   "ft": 64.63228207234262
+  },
+  "percakapan": {
+   "jumlah": 17,
+   "salin": 36.39053474597513,
+   "base": 47.889648404173656,
+   "ft": 62.20519089454495
+  },
+  "singkatan": {
+   "jumlah": 12,
+   "salin": 21.279544969885333,
+   "base": 43.71452363551788,
+   "ft": 53.0345934454403
+  },
+  "tak_dikenal": {
+   "jumlah": 4,
+   "salin": 49.66711245493352,
+   "base": 57.375500406267435,
+   "ft": 68.92313379547845
+  }
+ },
+ "dugaan": {
+  "base": {
+   "tata_bahasa": 31,
+   "salah_tafsir_slang": 9,
+   "distorsi_makna": 3,
+   "penghilangan": 7,
+   "halusinasi": 2
+  },
+  "ft": {
+   "tata_bahasa": 2,
+   "penghilangan": 4,
+   "salah_tafsir_slang": 3,
+   "distorsi_makna": 1,
+   "halusinasi": 1
+  }
+ },
+ "semantik": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+ "selisih": {
+  "chrf": {
+   "rata": 10.910642884871603,
+   "bawah": 7.8474247295881865,
+   "atas": 14.17965546088201
+  },
+  "rougeL": {
+   "rata": 10.43904290255723,
+   "bawah": 6.49679623204173,
+   "atas": 14.300678937834427
+  },
+  "semantik": {
+   "rata": 2.7311233052036217,
+   "bawah": -0.19722897232624523,
+   "atas": 5.587034476430793
+  }
+ }
+}

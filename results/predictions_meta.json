@@ -1,0 +1,24 @@
+{
+ "uji_asap": false,
+ "waktu": "2026-12-29T05:45:12.885040+00:00",
+ "backend": "transformers",
+ "jumlah": 114,
+ "detik": {
+  "base": 27.8,
+  "ft": 24.6
+ },
+ "model": {
+  "base": "Qwen/Qwen2.5-1.5B-Instruct",
+  "ft": "outputs/slangify-lora/adapter"
+ },
+ "inferensi": {
+  "max_new_tokens": 160,
+  "temperature": 0.0,
+  "top_k": 1,
+  "top_p": 1.0,
+  "repetition_penalty": 1.0,
+  "seed": 42
+ },
+ "prompt_sistem": "Kamu adalah penerjemah bahasa gaul Indonesia ke Bahasa Indonesia baku. Tulis ulang kalimat pengguna menjadi kalimat baku yang maknanya sama. Jangan menambah atau menghilangkan informasi. Jika ada kata yang artinya tidak kamu ketahui, pertahankan kata itu dalam tanda kutip dan jangan mengarang artinya. Jawab hanya dengan kalimat hasil terjemahan.",
+ "sha256_test": "5719b21faf0403df2f1c29d64236c479a53bad569b6e4d67923b75ec11b2cdb0"
+}

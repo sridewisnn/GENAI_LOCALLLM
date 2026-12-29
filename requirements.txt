@@ -1,0 +1,10 @@
+# Aplikasi (backend Ollama). Python 3.10 atau lebih baru.
+streamlit>=1.50
+pandas>=2.2
+altair>=5.5
+requests>=2.32
+PyYAML>=6.0
+sacrebleu>=2.4
+rouge-score>=0.1.2
+PySastrawi>=1.2
+wordfreq>=3.1

@@ -1,0 +1,78 @@
+{
+ "uji_asap": false,
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "qlora_4bit": true,
+ "dtype": "torch.float16",
+ "config": {
+  "model_name": "Qwen/Qwen2.5-1.5B-Instruct",
+  "data_dir": "data/processed",
+  "output_dir": "outputs/slangify-lora",
+  "seed": 42,
+  "max_length": 384,
+  "quantization": {
+   "load_in_4bit": true,
+   "bnb_4bit_quant_type": "nf4",
+   "bnb_4bit_use_double_quant": true
+  },
+  "lora": {
+   "r": 16,
+   "lora_alpha": 32,
+   "lora_dropout": 0.05,
+   "bias": "none",
+   "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+   ]
+  },
+  "training": {
+   "num_train_epochs": 4,
+   "per_device_train_batch_size": 8,
+   "per_device_eval_batch_size": 16,
+   "gradient_accumulation_steps": 2,
+   "learning_rate": 0.0002,
+   "weight_decay": 0.01,
+   "lr_scheduler_type": "cosine",
+   "warmup_steps": 25,
+   "max_grad_norm": 1.0,
+   "logging_steps": 10,
+   "eval_strategy": "steps",
+   "eval_steps": 50,
+   "save_strategy": "steps",
+   "save_steps": 50,
+   "save_total_limit": 2,
+   "load_best_model_at_end": true,
+   "metric_for_best_model": "eval_loss",
+   "greater_is_better": false
+  },
+  "early_stopping_patience": 3
+ },
+ "max_steps": -1,
+ "limit": null,
+ "contoh_train": 2095,
+ "contoh_val": 61,
+ "val_loss_awal": 1.1872915029525757,
+ "val_loss_akhir": 0.8671596646308899,
+ "train_loss": 0.3318702608346939,
+ "langkah": 200,
+ "checkpoint_terbaik": "outputs/slangify-lora/checkpoints/checkpoint-50",
+ "detik": 614.0,
+ "gpu": "Tesla T4",
+ "python": "3.13.18",
+ "paket": {
+  "torch": "2.14.1+cu130",
+  "transformers": "5.24.1",
+  "peft": "0.22.0",
+  "datasets": "5.0.1",
+  "accelerate": "1.16.0"
+ },
+ "sha256_data": {
+  "train": "5d95ec22eaa9df1754c9366f97dcd5a460f6ad5715dd5625805016c4d27bd281",
+  "validation": "6326e2701eea3813ff45a4a7018567f990ceec14cdd9f4cdf74a653edbd3d57e",
+  "test": "5719b21faf0403df2f1c29d64236c479a53bad569b6e4d67923b75ec11b2cdb0"
+ }
+}

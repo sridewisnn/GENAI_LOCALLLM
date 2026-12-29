@@ -1,0 +1,7 @@
+# Dipakai base DAN fine-tuned, di evaluasi maupun aplikasi. Greedy supaya hasil dapat diulang.
+max_new_tokens: 160
+temperature: 0.0
+top_k: 1
+top_p: 1.0
+repetition_penalty: 1.0
+seed: 42

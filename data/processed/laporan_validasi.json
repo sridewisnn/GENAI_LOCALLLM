@@ -1,0 +1,52 @@
+{
+ "jumlah": 2148,
+ "pelanggaran_keras": 0,
+ "perlu_dicek_manusia": 8,
+ "pasangan_bocor": 0,
+ "kata_target_di_luar_kamus": {
+  "otp-nya": 2
+ },
+ "rincian_keras": [],
+ "rincian_perlu_dicek": [
+  [
+   "slg-00459",
+   "penyangkalan berbeda",
+   "Lo inget gak waktu kita kesasar di Jogja gara-gara salah baca peta, terus malah nemu tempat makan enak? => Apakah kamu ingat ketika kita tersesat di Yogyakarta karena salah membaca peta, lalu justru menemukan tempat makan yang enak?"
+  ],
+  [
+   "slg-00978",
+   "penyangkalan berbeda",
+   "kemarin gua cabut gigi, sakitnya bukan main => Kemarin saya mencabut gigi, sakitnya luar biasa."
+  ],
+  [
+   "slg-01107",
+   "penyangkalan berbeda",
+   "Gue mah orangnya gampang gak enakan. => Saya orang yang mudah merasa sungkan."
+  ],
+  [
+   "slg-01853",
+   "penyangkalan berbeda",
+   "gue mah orangnya gampang nggak enakan => Saya orang yang mudah merasa sungkan."
+  ],
+  [
+   "slg-01892",
+   "penyangkalan berbeda",
+   "lo inget gk waktu kita kesasar di Jogja gara-gara salah baca peta, trs malah nemu tempat makan enak? => Apakah kamu ingat ketika kita tersesat di Yogyakarta karena salah membaca peta, lalu justru menemukan tempat makan yang enak?"
+  ],
+  [
+   "slg-01980",
+   "penyangkalan berbeda",
+   "Kemaren gue cabut gigi, sakitnya bukan main. => Kemarin saya mencabut gigi, sakitnya luar biasa."
+  ],
+  [
+   "slg-02044",
+   "penyangkalan berbeda",
+   "Sinyal ilang pas lg live, kesel ga tuh. => Sinyal hilang saat sedang siaran langsung, sangat mengesalkan."
+  ],
+  [
+   "slg-02045",
+   "rasio panjang 3.00",
+   "hbd bro, wyatb => Selamat ulang tahun, kawan, semoga yang terbaik selalu menyertaimu."
+  ]
+ ]
+}

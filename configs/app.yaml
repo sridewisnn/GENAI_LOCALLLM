@@ -1,0 +1,8 @@
+# Backend aplikasi: "ollama" (disarankan) atau "transformers" (memuat adapter langsung, tanpa Ollama)
+backend: ollama
+ollama_url: http://localhost:11434
+ollama_base: slangify-base
+ollama_ft: slangify
+hf_base: Qwen/Qwen2.5-1.5B-Instruct
+hf_adapter: outputs/slangify-lora/adapter
+timeout_s: 180
