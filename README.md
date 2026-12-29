@@ -4,7 +4,6 @@ Penerjemah bahasa gaul Indonesia ke Bahasa Indonesia baku. Memakai Qwen 2.5 1.5B
 
 Proyek 2 Local LLM, mata kuliah Generative AI (CAK4KBB3), S1 Informatika, Telkom University, 2026.
 
-![Halaman Beranda Slangify](docs/screenshots/beranda.png)
 
 ## Hasil
 
