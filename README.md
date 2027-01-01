@@ -51,7 +51,7 @@ Di macOS atau Linux, ganti baris keempat dengan `source .venv/bin/activate`.
 
 **2. Pasang model**
 
-File GGUF berukuran 1,6 GB per model, jadi tidak disimpan di repositori ini. Buat sendiri lewat notebook di `notebooks/`, lalu letakkan kedua `.gguf` dan kedua `Modelfile` di `outputs/gguf/`.
+File GGUF berukuran 1,6 GB per model, jadi tidak disimpan di repositori ini. Unduh keempat filenya dari [Google Drive](https://drive.google.com/drive/folders/1dM4kN3quhurjkcBtLh5RfbiPb2YDl5cI), lalu letakkan di `outputs/gguf/`. Buat foldernya jika belum ada. Model juga bisa dibuat sendiri lewat notebook di `notebooks/`.
 
 ```bash
 cd outputs/gguf
